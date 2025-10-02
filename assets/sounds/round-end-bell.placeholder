@@ -1,0 +1,11 @@
+This is a placeholder for the bell sound file. 
+
+In a real implementation, place a 1-2 second bell sound file (MP3 or WAV format) here named 'round-end-bell.mp3'.
+
+The sound should be:
+- Pleasant bell or chime sound
+- 1-2 seconds duration
+- High quality but mobile-optimized (< 100KB)
+- 44.1kHz sample rate recommended
+
+The feedbackService will gracefully handle the missing file and continue with haptic feedback only.
