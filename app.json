@@ -6,15 +6,25 @@
     "version": "1.0.0",
     "orientation": "portrait",
     "userInterfaceStyle": "light",
-    "newArchEnabled": true,
+    "newArchEnabled": false,
     "icon": "./assets/images/icon.png",
+    "owner": "sushisnack",
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.yerromnitsuj.timeauction"
+      "bundleIdentifier": "com.yerromnitsuj.timeauction",
+      "buildConfiguration": "Release",
+      "config": {
+        "usesNonExemptEncryption": false
+      }
     },
     "android": {
       "edgeToEdgeEnabled": true,
       "package": "com.yerromnitsuj.timeauction"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "afb41b7f-c219-4ee3-8cfb-ac4cd5f0b499"
+      }
     }
   }
 }
